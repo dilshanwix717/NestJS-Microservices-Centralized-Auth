@@ -13,6 +13,7 @@ export class AppController {
 
   @MessagePattern('validate-token')
   async validateToken(@Payload() token: string) {
+    console.log('Validating token in API Gateway:', token);
     return this.appService.validateToken(token);
   }
 }
